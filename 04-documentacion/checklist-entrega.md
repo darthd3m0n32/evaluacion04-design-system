@@ -34,7 +34,7 @@
 - [x] Spacing y Radius.
 - [x] Elevation/1.
 - [x] DiagnÃ³stico con â‰¥6 problemas.
-- [ ] Button con 12 variantes en un component set (captura).
+- [ ] Button con 12 variantes en un component set (captura: figma-button-12-variantes.png en img\p2-button).
 - [x] Propiedades solicitadas (Label, Show icon, Icon).
 - [x] Focus con anillo de 2 px.
 - [ ] Prueba Fixed/Hug contents.
@@ -61,7 +61,7 @@
 - [x] Estructura DTCG comprobada.
 - [x] Alias conservados.
 - [x] README completo (con placeholders).
-- [ ] Enlace Figma real `can view`.
+- [x] Enlace Figma real `can view`.
 - [x] â‰¥3 badges.
 - [x] Tabla de contenidos.
 - [ ] ImÃ¡genes y rutas vÃ¡lidas (reales).
